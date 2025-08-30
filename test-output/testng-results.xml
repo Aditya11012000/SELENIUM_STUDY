@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-04T09:25:18 IST" name="Default suite" finished-at="2025-08-04T09:25:34 IST" duration-ms="15674">
+    <groups>
+    </groups>
+    <test started-at="2025-08-04T09:25:18 IST" name="Default test" finished-at="2025-08-04T09:25:34 IST" duration-ms="15674">
+      <class name="DataProviderStudy.DataProviderMain">
+        <test-method signature="f(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:DataProviderStudy.DataProviderMain@757277dc]" started-at="2025-08-04T09:25:18 IST" name="f" data-provider="user2" finished-at="2025-08-04T09:25:29 IST" duration-ms="11098" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Jasprit]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Bumrah]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[7777777777]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[pass@009]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method signature="f(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:DataProviderStudy.DataProviderMain@757277dc]" started-at="2025-08-04T09:25:29 IST" name="f" data-provider="user2" finished-at="2025-08-04T09:25:34 IST" duration-ms="4503" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Akshar]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Patel]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[5555555555]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[pass@111]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+      </class> <!-- DataProviderStudy.DataProviderMain -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
